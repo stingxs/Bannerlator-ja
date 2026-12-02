@@ -1,42 +1,38 @@
 {
-  "versionCode": 110,
-  "versionName": "3.3.0",
-  "notes": "Bannerlator 3.3.0: neon icon, launch and exit screens (game cover + save / cloud message on exit), games from other Steam clients in Downloads, Library card labels, dark Windows colours by default, container links in the Android browser, container-desktop Steam games through SteamLite, yserver r2, Game Controller Tester 3.00, Lab in all 32 languages.",
+  "versionCode": 111,
+  "versionName": "3.3.1",
+  "notes": "Bannerlator 3.3.1: own signing key (installs over 3.3.0, keeps everything), clean VirusTotal scans on all four APKs, Wine 9.20 container desktops no longer close after 8 s, bundled FEX 2508 removed (settings move to 2609).",
   "highlights": [
     {
-      "title": "Neon look",
-      "text": "New app icon, neon launch and exit screens; the exit screen shows the game's cover and the save / cloud message."
+      "title": "Own signing key",
+      "text": "Signed with Bannerlator's own key instead of the public test key; installs over 3.3.0 and keeps everything."
     },
     {
-      "title": "Games from other Steam clients",
-      "text": "Games another Steam client installed in your library folders appear in Downloads; Remove keeps their files."
+      "title": "Clean on VirusTotal",
+      "text": "All four APKs scan clean; each release page links a VirusTotal report for every APK."
     },
     {
-      "title": "Library card labels",
-      "text": "Pick what each Library card shows, or art only."
+      "title": "Container desktop fix",
+      "text": "A Wine 9.20 container started without a game no longer closes after 8 seconds."
     },
     {
-      "title": "Windows desktop",
-      "text": "Dark Windows colours by default, links in the Android browser, container-desktop Steam games through SteamLite."
-    },
-    {
-      "title": "32 languages",
-      "text": "Every Lab text is now translated into all 32 languages."
+      "title": "FEX 2508 removed",
+      "text": "Containers and games set to FEX 2508 move to 2609, or to a downloaded FEX 2508, at their next launch."
     }
   ],
-  "publishedAt": "2026-11-29",
+  "publishedAt": "2026-12-01",
   "minSupported": 1,
   "size": {
-    "com.winlator.banner": 608022181
+    "com.winlator.banner": 604169980
   },
   "apkSha256": {
-    "com.winlator.banner": "3e87711e1d239a5d786965615b62598984cf4730ac796864989883de1d143f66"
+    "com.winlator.banner": "04ace4924d90237467b8040d5b6c18a2d553979d8575b50dab7205c1ecbbcea9"
   },
   "apkUrl": {
-    "com.winlator.banner": "https://github.com/stingxs/Bannerlator-ja/releases/download/3.3.0/Bannerlator-3.3.0-standard.apk"
+    "com.winlator.banner": "https://github.com/stingxs/Bannerlator-ja/releases/download/3.3.1/Bannerlator-3.3.1-standard.apk"
   },
   "apk": {
-    "com.winlator.banner": "Bannerlator-3.3.0-standard.apk"
+    "com.winlator.banner": "Bannerlator-3.3.1-standard.apk"
   },
   "patches": {}
 }
