@@ -1,38 +1,42 @@
 {
-  "versionCode": 111,
-  "versionName": "3.3.1",
-  "notes": "Bannerlator 3.3.1: own signing key (installs over 3.3.0, keeps everything), clean VirusTotal scans on all four APKs, Wine 9.20 container desktops no longer close after 8 s, bundled FEX 2508 removed (settings move to 2609).",
+  "versionCode": 112,
+  "versionName": "3.3.2",
+  "notes": "Bannerlator 3.3.2: NeuralScale upscaler (off by default; FSR 4 on the NPU on supported phones), Direct DInput and DirectInput vibration, a shader cache and FEX code cache for each game with Prepare shaders, HDR and Qualcomm's System driver on Wayland, A Plague Tale: Requiem and The Crew 2 fixes, antivirus false positives fixed.",
   "highlights": [
     {
-      "title": "Own signing key",
-      "text": "Signed with Bannerlator's own key instead of the public test key; installs over 3.3.0 and keeps everything."
+      "title": "NeuralScale upscaler",
+      "text": "Off by default: turn it on for games with DLSS, XeSS or FSR to use FSR 4 or SGSR 2, on the NPU where the phone has one."
     },
     {
-      "title": "Clean on VirusTotal",
-      "text": "All four APKs scan clean; each release page links a VirusTotal report for every APK."
+      "title": "DirectInput controllers",
+      "text": "Direct DInput reads the pad straight from Bannerlator, and DirectInput games can now make it vibrate."
     },
     {
-      "title": "Container desktop fix",
-      "text": "A Wine 9.20 container started without a game no longer closes after 8 seconds."
+      "title": "A cache for each game",
+      "text": "Each game keeps its own shader and FEX code cache; Prepare shaders rebuilds them after a driver change."
     },
     {
-      "title": "FEX 2508 removed",
-      "text": "Containers and games set to FEX 2508 move to 2609, or to a downloaded FEX 2508, at their next launch."
+      "title": "Wayland HDR + System driver",
+      "text": "HDR10 output and Qualcomm's own driver work in Wayland mode; Banners-AIO now comes with the app."
+    },
+    {
+      "title": "Game fixes",
+      "text": "A Plague Tale: Requiem saves load and it starts; The Crew 2 starts; DirectX 12 feature level is now Auto."
     }
   ],
-  "publishedAt": "2026-12-01",
+  "publishedAt": "2026-12-13",
   "minSupported": 1,
   "size": {
-    "com.winlator.banner": 604169980
+    "com.winlator.banner": 606025711
   },
   "apkSha256": {
-    "com.winlator.banner": "04ace4924d90237467b8040d5b6c18a2d553979d8575b50dab7205c1ecbbcea9"
+    "com.winlator.banner": "8f0a18dec327849f20dda2d37a90036e6482128ad3e6b2bd347377b6445c2ca2"
   },
   "apkUrl": {
-    "com.winlator.banner": "https://github.com/stingxs/Bannerlator-ja/releases/download/3.3.1/Bannerlator-3.3.1-standard.apk"
+    "com.winlator.banner": "https://github.com/stingxs/Bannerlator-ja/releases/download/3.3.2/Bannerlator-3.3.2-standard.apk"
   },
   "apk": {
-    "com.winlator.banner": "Bannerlator-3.3.1-standard.apk"
+    "com.winlator.banner": "Bannerlator-3.3.2-standard.apk"
   },
   "patches": {}
 }
