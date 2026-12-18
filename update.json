@@ -1,42 +1,30 @@
 {
-  "versionCode": 113,
-  "versionName": "3.4.0",
-  "notes": "Bannerlator 3.4.0: Steam screen with Valve's Steam client, in-game Steam page (achievements, guides, friends), the NPU upscaler on Snapdragon 8 Gen 2 and 8 Gen 3 with a new NPU page, settings in fold-away groups, a neon Fusion HUD with a new Bar size, one Direct controller switch.",
+  "versionCode": 114,
+  "versionName": "3.4.1",
+  "notes": "Bannerlator 3.4.1: fixes the pad disappearing in games that load XInput but read DirectInput, and the HUD showing the wrong graphics API.",
   "highlights": [
     {
-      "title": "Steam screen",
-      "text": "Valve's Steam client inside the app, signed in with the account Bannerlator already uses; Steam games start through the app."
+      "title": "Direct controller",
+      "text": "Games that load XInput but read DirectInput keep the pad in DirectInput's device list, so the pad works in both APIs."
     },
     {
-      "title": "In-game Steam page",
-      "text": "Achievements, community guides and friends for Windows Steam games, from the in-game menu."
-    },
-    {
-      "title": "NPU on more chips",
-      "text": "The NPU upscaler also runs on the Snapdragon 8 Gen 2 and 8 Gen 3; a new NPU page shows every game."
-    },
-    {
-      "title": "Tidier settings",
-      "text": "Fold-away groups in game, container and new-container settings, and nothing cut off."
-    },
-    {
-      "title": "Neon Fusion HUD",
-      "text": "Every HUD size is a neon panel in your accent colour, plus a new Bar size across the screen."
+      "title": "HUD API label",
+      "text": "The HUD shows the graphics API the game is really drawing with, live, and no longer freezes on an old answer."
     }
   ],
-  "publishedAt": "2026-12-15",
+  "publishedAt": "2026-12-17",
   "minSupported": 1,
   "size": {
-    "com.winlator.banner": 606281409
+    "com.winlator.banner": 606282371
   },
   "apkSha256": {
-    "com.winlator.banner": "dd80fc35329bbaafeeb157d3e83679aafe3c82e113725213aeecf234c7b660d6"
+    "com.winlator.banner": "acf551651b28b5845e8709671f66a4f2dc216ed772526caa8fb5088fe10f32f3"
   },
   "apkUrl": {
-    "com.winlator.banner": "https://github.com/stingxs/Bannerlator-ja/releases/download/3.4.0/Bannerlator-3.4.0-standard.apk"
+    "com.winlator.banner": "https://github.com/stingxs/Bannerlator-ja/releases/download/3.4.1/Bannerlator-3.4.1-standard.apk"
   },
   "apk": {
-    "com.winlator.banner": "Bannerlator-3.4.0-standard.apk"
+    "com.winlator.banner": "Bannerlator-3.4.1-standard.apk"
   },
   "patches": {}
 }
